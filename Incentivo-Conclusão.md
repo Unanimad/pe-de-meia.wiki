@@ -10,3 +10,7 @@
 
 * Ao cursar novamente uma série que tenha abandonado ou na qual tenha sido reprovado, o estudante não fará jus ao Incentivo Conclusão relativo à respectiva série.
 > Referência: [Decreto Nº 83, Art. 21º § 2º ](https://www.in.gov.br/web/dou/-/portaria-n-83-de-7-de-fevereiro-de-2024-542249506#:~:text=%C2%A7%202%C2%BA%20Ao%20cursar%20novamente%20uma%20s%C3%A9rie%20que%20tenha%20abandonado%20ou%20na%20qual%20tenha%20sido%20reprovado%2C%20o%20estudante%20n%C3%A3o%20far%C3%A1%20jus%20ao%20Incentivo%20Conclus%C3%A3o%20relativo%20%C3%A0%20respectiva%20s%C3%A9rie.)
+
+
+* As informações relativas à aprovação do estudante ao final de cada série do ensino médio, bem como à sua participação nos exames do Saeb e nos exames realizados pelos sistemas de avaliação externa dos entes federativos é condição necessária para a verificação do requisito relativo ao Incentivo Conclusão e deverão ser transmitidas de forma simultânea, conforme calendário operacional do ano-referência.
+> Referência: [Decreto Nº 83, Art. 21º § 3º ](https://www.in.gov.br/web/dou/-/portaria-n-83-de-7-de-fevereiro-de-2024-542249506#:~:text=%C2%A7%203%C2%BA%20As%20informa%C3%A7%C3%B5es%20relativas,operacional%20do%20ano%2Drefer%C3%AAncia.)
