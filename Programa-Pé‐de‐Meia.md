@@ -21,3 +21,14 @@
 * falecimento;
 * situação comprovada de fraude ou irregularidade.
 > Referência: [Decreto Nº 11.901 Art. 5º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=Art.%205%C2%BA%20%C2%A0S%C3%A3o,fraude%20ou%20irregularidade.) | [Portaria Nº 83 Art. 23º](https://www.in.gov.br/web/dou/-/portaria-n-83-de-7-de-fevereiro-de-2024-542249506#:~:text=Art.%2023.%20S%C3%A3o,fraude%20ou%20irregularidade.)
+
+
+
+### Calendário para verificação da elegibilidade (2024)
+*** 
+* A informação do CadÚnico `até o dia 10 de fevereiro de 2024.
+* A informação sobre a matrícula dos estudantes, transmitida pelos sistemas de ensino e pelas instituições federais `até o dia 12 de março de 2024`.
+*  eventuais correções relativas aos registros de matrícula dos estudantes, informadas pelos sistemas de ensino e pelas instituições federais `até o dia 10 de junho de 2024`.
+
+
+> Referência:[Portaria Nº 84, Art. 2º  § 2º](https://www.in.gov.br/web/dou/-/portaria-n-84-de-7-de-fevereiro-de-2024-542258771#:~:text=%C2%A7%202%C2%BA%20Para%20o,junho%20de%202024.) | [Portaria Nº 210 Art. 2º, que altera o Art. 2º da Portaria Nº 84, de 7 de Fevereiro de 2024](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=1&data=12/03/2024&totalArquivos=2)
