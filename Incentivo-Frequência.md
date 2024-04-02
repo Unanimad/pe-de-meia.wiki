@@ -3,4 +3,4 @@
 ***
 
 * Frequência escolar mínima de 80% do total de horas letivas, aferida pela média do período letivo ou pela frequência mensal.
-> Referência: `Decreto Nº 11.901, Art. 4º § 2º`
+> Referência: [Decreto Nº 11.901, Art. 4º § 2º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=%C2%A7%202%C2%BA%20%C2%A0A%20concess%C3%A3o%20do%20Incentivo%20Frequ%C3%AAncia%20ter%C3%A1%20como%20requisito%20a%20frequ%C3%AAncia%20escolar%20m%C3%ADnima%20de%20oitenta%20por%20cento%20do%20total%20de%20horas%20letivas%2C%20aferida%20pela%20m%C3%A9dia%20do%20per%C3%ADodo%20letivo%20transcorrido%20ou%20pela%20frequ%C3%AAncia%20mensal%20do%20estudante%2C%20nos%20termos%20estabelecidos%20em%20ato%20do%20Ministro%20de%20Estado%20da%20Educa%C3%A7%C3%A3o.)
