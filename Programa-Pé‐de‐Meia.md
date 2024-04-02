@@ -20,4 +20,4 @@
 * evasão, abandono ou reprovação por duas vezes consecutivas ou pelo período de dois anos;
 * falecimento;
 * situação comprovada de fraude ou irregularidade.
-> Referência: [Decreto Nº 11.901 Art. 5º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=Art.%205%C2%BA%20%C2%A0S%C3%A3o,fraude%20ou%20irregularidade.)
+> Referência: [Decreto Nº 11.901 Art. 5º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=Art.%205%C2%BA%20%C2%A0S%C3%A3o,fraude%20ou%20irregularidade.) | [Portaria Nº 83 Art. 23º](https://www.in.gov.br/web/dou/-/portaria-n-83-de-7-de-fevereiro-de-2024-542249506#:~:text=Art.%2023.%20S%C3%A3o,fraude%20ou%20irregularidade.)
