@@ -31,4 +31,4 @@
 *  eventuais correções relativas aos registros de matrícula dos estudantes, informadas pelos sistemas de ensino e pelas instituições federais `até o dia 10 de junho de 2024`.
 
 
-> Referência:[Portaria Nº 84, Art. 2º  § 2º](https://www.in.gov.br/web/dou/-/portaria-n-84-de-7-de-fevereiro-de-2024-542258771#:~:text=%C2%A7%202%C2%BA%20Para%20o,junho%20de%202024.) | [Portaria Nº 210 Art. 2º, que altera o Art. 2º da Portaria Nº 84, de 7 de Fevereiro de 2024](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=1&data=12/03/2024&totalArquivos=2)
+> Referência: [Portaria Nº 84, Art. 2º  § 2º](https://www.in.gov.br/web/dou/-/portaria-n-84-de-7-de-fevereiro-de-2024-542258771#:~:text=%C2%A7%202%C2%BA%20Para%20o,junho%20de%202024.) | [Portaria Nº 210 Art. 2º, que altera o Art. 2º da Portaria Nº 84, de 7 de Fevereiro de 2024](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=1&data=12/03/2024&totalArquivos=2)
