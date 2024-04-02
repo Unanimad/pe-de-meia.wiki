@@ -15,12 +15,26 @@
 
 ### Desligamento do Programa Pé-de-Meia
 ***
-* Requerimento do interessado
-* perda dos requisitos de elegibilidade, na forma prevista no [Art. 3º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=Art.%203%C2%BA%20%C2%A0S%C3%A3o,Governo%20Federal%20%2D%20Cad%C3%9Anico.)
-* evasão, abandono ou reprovação por duas vezes consecutivas ou pelo período de dois anos;
-* falecimento;
-* situação comprovada de fraude ou irregularidade.
+
+I - Requerimento do interessado
+
+II - perda dos requisitos de elegibilidade, na forma prevista no [Art. 3º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=Art.%203%C2%BA%20%C2%A0S%C3%A3o,Governo%20Federal%20%2D%20Cad%C3%9Anico.)
+
+III - evasão, abandono ou reprovação por duas vezes consecutivas ou pelo período de dois anos;
+
+IV - falecimento;
+V - situação comprovada de fraude ou irregularidade.
+
 > Referência: [Decreto Nº 11.901 Art. 5º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=Art.%205%C2%BA%20%C2%A0S%C3%A3o,fraude%20ou%20irregularidade.) | [Portaria Nº 83 Art. 23º](https://www.in.gov.br/web/dou/-/portaria-n-83-de-7-de-fevereiro-de-2024-542249506#:~:text=Art.%2023.%20S%C3%A3o,fraude%20ou%20irregularidade.)
+
+* Na hipótese II, o estudante poderá requerer, após a obtenção do certificado de conclusão do ensino médio, o montante do Incentivo Conclusão acumulado por ano letivo cursado na rede pública, no prazo de quatro anos, contado da data de seu desligamento.
+
+* Nas hipóteses  I, III, IV e V, o estudante não fará jus ao recebimento do montante acumulado por ano letivo de que trata o [inciso III do caput do art. 4º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=%C2%A7%204%C2%BA%C2%A0%20O%20valor%20do%20Incentivo%20Conclus%C3%A3o%20ser%C3%A1%20acumulado%20por%20ano%20letivo%20conclu%C3%ADdo%20com%20aprova%C3%A7%C3%A3o%20e%20somente%20ser%C3%A1%20resgatado%20ap%C3%B3s%20a%20obten%C3%A7%C3%A3o%20do%20certificado%20de%20conclus%C3%A3o%20do%20ensino%20m%C3%A9dio.).
+
+* Na hipótese V, o estudante não terá direito ao reingresso no Programa Pé-de-Meia, ainda que permaneça elegível.
+
+> Referência: [Decreto Nº 11.901 Art. 5º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/D11901.htm#:~:text=Art.%205%C2%BA%20%C2%A0S%C3%A3o,fraude%20ou%20irregularidade.)
+
 
 
 
