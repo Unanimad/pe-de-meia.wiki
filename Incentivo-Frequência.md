@@ -8,7 +8,7 @@
  | [Portaria Nº 83 Art. 19º ](https://www.in.gov.br/web/dou/-/portaria-n-83-de-7-de-fevereiro-de-2024-542249506#:~:text=Art.%2019.%20A%20concess%C3%A3o%20do%20Incentivo%20Frequ%C3%AAncia%20ter%C3%A1%20como%20requisito%20a%20verifica%C3%A7%C3%A3o%20da%20frequ%C3%AAncia%20escolar%20mensal%20dos%20estudantes.)
 
 
-* Em caso de oferta do ensino médio articulada à educação profissional técnica de nível médio na forma integrada, a carga horária dos componentes curriculares obrigatórios do curso técnico, incluindo, quando couber, aquela destinada ao estágio curricular obrigatório, será contabilizada para aferição de frequência.
+* Em caso de oferta do ensino médio articulada à educação profissional técnica de nível médio na forma integrada, a carga horária dos componentes curriculares obrigatórios do curso técnico, incluindo, quando couber, aquela destinada ao estágio curricular obrigatório, `será contabilizada para aferição de frequência.`
 > Referência: [Portaria Nº 210 Art. 1º, que altera o Art. 19º da Portaria Nº 83, de 7 de Fevereiro de 2024](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=1&data=12/03/2024&totalArquivos=2)
 
 * Ao cursar novamente a série que tenha abandonado ou na qual tenha sido reprovado, o estudante fará jus ao Incentivo Frequência relativo à respectiva série apenas uma vez durante seu período de permanência no ensino médio.
