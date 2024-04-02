@@ -26,7 +26,7 @@
 
 ### Calendário para verificação da elegibilidade (2024)
 *** 
-* A informação do CadÚnico `até o dia 10 de fevereiro de 2024.
+* A informação do CadÚnico `até o dia 10 de fevereiro de 2024`.
 * A informação sobre a matrícula dos estudantes, transmitida pelos sistemas de ensino e pelas instituições federais `até o dia 12 de março de 2024`.
 *  eventuais correções relativas aos registros de matrícula dos estudantes, informadas pelos sistemas de ensino e pelas instituições federais `até o dia 10 de junho de 2024`.
 
@@ -37,5 +37,10 @@
 
 * Na impossibilidade de transmissão das informações relativas ao incentivo de frequência escolar até a data-limite definida no calendário operacional, ou na necessidade de correção e atualização das
 informações já prestadas, os sistemas de ensino e as instituições federais poderão efetuar a transmissão das informações pelo período de até `três meses`, conforme calendário que consta no [Anexo II](https://www.in.gov.br/web/dou/-/portaria-n-84-de-7-de-fevereiro-de-2024-542258771#:~:text=22/03/2024-,ANEXO%20II,-INCENTIVO%20MATR%C3%8DCULA%20%2D%20ANO) desta Portaria.
+No período sem informações o pagamento será continuado por até três meses.
+
+* As parcelas pagas sem as respectivas informações de frequência de que trata o § 1º poderão ser convalidadas mediante justificativas apresentadas pelos sistemas de ensino e as instituições federais e aprovadas pelo Ministério da Educação.
+* Em caso de não apresentação de justificativa ou de não aprovação da justificativa pelo Ministério da Educação de que trata o § 1º, serão suspensas as parcelas subsequentes pelo período em que foram pagas sem as respectivas informações.
+* Em caso de correção ou atualização de informações em que for aferido pagamento realizado indevidamente, serão suspensas as parcelas subsequentes pelo período em que foram pagas de forma indevida, inclusive aquelas parcelas previstas em calendário distinto do pagamento indevido." (NR)
 
 > Referência: [Portaria Nº 210 Art. 2º, que altera o Art. 8º da Portaria Nº 84, de 7 de Fevereiro de 2024](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=1&data=12/03/2024&totalArquivos=2)
