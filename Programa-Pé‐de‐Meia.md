@@ -1,6 +1,4 @@
-#  Programa Pé‐de‐Meia
-
- ### Regra de negócio 
+### Regra de negócio 
 
 ***
 
