@@ -1,1 +1,1 @@
-Welcome to the pe-de-meia wiki!
+O Pé-de-Meia é um programa de incentivo financeiro-educacional, na modalidade de poupança, destinado a promover a permanência e a conclusão escolar de estudantes matriculados no ensino médio público. Por meio do incentivo à permanência escolar, o programa quer democratizar o acesso e reduzir a desigualdade social entre os jovens do ensino médio, além de promover mais inclusão social pela educação, estimulando a mobilidade social. 
