@@ -10,6 +10,9 @@
 * Para a modalidade de Educação de Jovens e Adultos (EJA), são elegíveis ao incentivo os estudantes de 19 a 24 anos.
 > Referência: [LEI Nº 14.818 Art. 1º § 2](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14818.htm#:~:text=%C2%A7%202%C2%BA%20Para%20a%20modalidade%20de%20Educa%C3%A7%C3%A3o%20de%20Jovens%20e%20Adultos%20(EJA)%2C%20s%C3%A3o%20eleg%C3%ADveis%20ao%20incentivo%20de%20que%20trata%20esta%20Lei%20os%20estudantes%20de%2019%20(dezenove)%20a%2024%20(vinte%20e%20quatro)%20anos.) 
 
+* Os estudantes elegíveis que integrem famílias beneficiárias do Programa Bolsa Família, têm prioridade na concessão dos incentivos financeiro-educacionais do Programa Pé-de-Meia.
+> Referência: [Portaria Nº 83 Art. 4º § 1º](https://www.in.gov.br/web/dou/-/portaria-n-83-de-7-de-fevereiro-de-2024-542249506#:~:text=%C2%A7%201%C2%BA%20Os%20estudantes%20eleg%C3%ADveis%20que%20integrem%20fam%C3%ADlias%20benefici%C3%A1rias%20do%20Programa%20Bolsa%20Fam%C3%ADlia%2C%20de%20que%20trata%20a%20Lei%20n%C2%BA%2014.601%2C%20de%2019%20de%20junho%20de%202023%2C%20t%C3%AAm%20prioridade%20na%20concess%C3%A3o%20dos%20incentivos%20financeiro%2Deducacionais%20do%20Programa%20P%C3%A9%2Dde%2DMeia.)
+
 ### Desligamento do Programa Pé-de-Meia
 ***
 * Requerimento do interessado
