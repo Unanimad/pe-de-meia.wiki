@@ -32,3 +32,10 @@
 
 
 > Referência: [Portaria Nº 84, Art. 2º  § 2º](https://www.in.gov.br/web/dou/-/portaria-n-84-de-7-de-fevereiro-de-2024-542258771#:~:text=%C2%A7%202%C2%BA%20Para%20o,junho%20de%202024.) | [Portaria Nº 210 Art. 2º, que altera o Art. 2º da Portaria Nº 84, de 7 de Fevereiro de 2024](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=1&data=12/03/2024&totalArquivos=2)
+
+
+
+* Na impossibilidade de transmissão das informações relativas ao incentivo de frequência escolar até a data-limite definida no calendário operacional, ou na necessidade de correção e atualização das
+informações já prestadas, os sistemas de ensino e as instituições federais poderão efetuar a transmissão das informações pelo período de até `três meses`, conforme calendário que consta no [Anexo II](https://www.in.gov.br/web/dou/-/portaria-n-84-de-7-de-fevereiro-de-2024-542258771#:~:text=22/03/2024-,ANEXO%20II,-INCENTIVO%20MATR%C3%8DCULA%20%2D%20ANO) desta Portaria.
+
+> Referência: [Portaria Nº 210 Art. 2º, que altera o Art. 8º da Portaria Nº 84, de 7 de Fevereiro de 2024](https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?jornal=600&pagina=1&data=12/03/2024&totalArquivos=2)
