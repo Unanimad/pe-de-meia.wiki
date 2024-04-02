@@ -1,4 +1,4 @@
-### Regra de negocio
+### Regra de negócio
 
 ***
 
